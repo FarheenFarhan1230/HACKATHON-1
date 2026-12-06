@@ -590,15 +590,25 @@ body {
 }
 
 .provider-avatar {
-    width: 60px;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 90px;
+    height: 90px;
     border-radius: 50%;
-    background-color: #E1F1E5;
-    color: var(--brand);
-    font-size: 25px;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 3px solid #1E7A3E;
+    transition: 0.4s ease;
+}
+
+.provider-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.provider-card:hover .provider-avatar {
+    transform: scale(1.08);
+    border-color: #2E9B4F;
 }
 
 .verified {
@@ -731,17 +741,26 @@ body {
     cursor: pointer;
 }
 
-.profile-icon {
-    width: 75px;
-    height: 75px;
-    background: #E4F3E8;
-    color: #1E7A3E;
+.profile-image {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px;
     border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 30px;
-    margin: 0 auto 18px;
+    overflow: hidden;
+    border: 3px solid #1E7A3E;
+    transition: 0.4s ease;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-card:hover .profile-image {
+    transform: scale(1.08);
+    border-color: #2E9B4F;
 }
 
 .profile-card h3 {
@@ -1105,7 +1124,6 @@ body {
 
 .footer-contact p:hover{
     color: #1E7A3E;
-    transform: scale(1.15);
 }
 
 .footer-bottom {
