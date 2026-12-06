@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Our Link -->
+     <link rel="stylesheet" href="./style.css">
+    </head>
+
+<body>
+    <!-- Header -->
+   <header class="header">
+    <div class="container header-inner">
+
+        <a href="#" class="logo"><i class="fas fa-house"></i>Sahulat</a>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            <i class="fas fa-bars"></i>
+        </label>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./providers.html">Providers</a></li>
+                <li><a href="./providerprofile.html">Provider Profiles</a></li>
+                <li><a href="./bookservices.html">Book Service</a></li>
+                <li><a href="./mybookings.html">My Bookings</a></li>
+                <li><a href="#booking" class="login-btn">Login</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+    <!-- Hero Section -->
+<section class="hero">
+
+    <div class="container hero-content">
+
+        <!-- Hero Text -->
+        <div class="hero-text">
+
+            <span class="hero-tag">WELCOME TO SAHULAT</span>
+
+            <h1>
+                Find Trusted Home Services
+                <span>Near You</span>
+            </h1>
+
+            <p>
+                Book reliable professionals for your home.
+                From cleaning to repairs, get the help you need
+                quickly and easily.
+            </p>
+
+            <!-- Search Bar -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    placeholder="What service do you need?"
+                >
+
+                <button type="button">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wft-9LMn2jtImMDLV8ibPIdyMTk2sFHzMqIVRtF2ZA&s=10"
+                alt="Home cleaning service"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services Categories Section -->
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>WHAT WE OFFER</span>
+            <h2>Our Popular Services</h2>
+            <p>
+                Find the right professionals for all your
+                home service needs.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-broom"></i>
+                </div>
+                <h3>Home Cleaning</h3>
+                <p>
+                    Professional cleaning services
+                    to keep your home fresh.
+                </p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3>Electrical</h3>
+                <p>
+                    Reliable electricians for
+                    your home electrical needs.
+                </p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-faucet"></i>
+                </div>
+                <h3>Plumbing</h3>
+                <p>
+                    Get help with taps, pipes
+                    and plumbing repairs.
+                </p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3>Appliance Repair</h3>
+                <p>
+                    Skilled professionals for
+                    your home appliance repairs.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Providers Section -->
+<section class="providers" id="providers">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR PROFESSIONALS</span>
+            <h2>Trusted Service Providers</h2>
+            <p>
+                Find experienced and verified professionals
+                for your home services.
+            </p>
+        </div>
+
+        <div class="providers-grid">
+
+            <!-- Provider 1 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Shiza Khan</h3>
+                <p class="provider-service">Electrical Expert</p>
+
+                <div class="provider-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Karachi</span>
+                    <span><i class="fa-solid fa-star"></i> 4.8 Rating</span>
+                </div>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+            <!-- Provider 2 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Amna Raza</h3>
+                <p class="provider-service">Plumbing Expert</p>
+
+                <div class="provider-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Lahore</span>
+                    <span><i class="fa-solid fa-star"></i> 4.7 Rating</span>
+                </div>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+            <!-- Provider 3 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Areeba Malik</h3>
+                <p class="provider-service">Home Cleaning</p>
+
+                <div class="provider-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Islamabad</span>
+                    <span><i class="fa-solid fa-star"></i> 4.9 Rating</span>
+                </div>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="provider-profiles" id="provider-profiles">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Meet Our Service Providers</h2>
+            <p>Choose a trusted professional for your home services.</p>
+        </div>
+
+        <div class="profile-grid">
+
+            <!-- Shiza Khan -->
+            <div class="profile-card" id="ahmed-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h3>Shiza Khan</h3>
+                <p class="service-name">Electrical Repair Expert</p>
+                <p><strong>Areas:</strong> Gulshan, DHA, Clifton</p>
+                <p><strong>Rating:</strong> ⭐ 4.8 / 5</p>
+                <p><strong>Price:</strong> PKR 1,500 – 5,000</p>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+
+            <!-- Amna Raza -->
+            <div class="profile-card" id="ali-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h3>Amna Raza</h3>
+                <p class="service-name">Plumbing Expert</p>
+                <p><strong>Areas:</strong> Gulberg, Model Town, DHA</p>
+                <p><strong>Rating:</strong> ⭐ 4.7 / 5</p>
+                <p><strong>Price:</strong> PKR 1,000 – 4,000</p>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+
+            <!-- Areeba Malik -->
+            <div class="profile-card" id="usman-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h3>Areeba Malik</h3>
+                <p class="service-name">Home Cleaning Expert</p>
+                <p><strong>Areas:</strong> F-6, F-7, Blue Area</p>
+                <p><strong>Rating:</strong> ⭐ 4.9 / 5</p>
+                <p><strong>Price:</strong> PKR 2,000 – 6,000</p>
+                <a href="#booking" class="btn">Book Now</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="booking-section" id="booking">
+    <div class="container">
+        <div class="booking-heading">
+            <h2>Book Your Service</h2>
+            <p>Fill in your details to request a home service.</p>
+        </div>
+
+        <div class="booking-card">
+            <form>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                        placeholder="03XX-XXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="area">Your Area</label>
+                    <input type="text" id="area"
+                        placeholder="Enter your area" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Booking Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Time Slot</label>
+                    <select id="time" required>
+                        <option value="">Select a time slot</option>
+                        <option>9:00 AM - 12:00 PM</option>
+                        <option>12:00 PM - 3:00 PM</option>
+                        <option>3:00 PM - 6:00 PM</option>
+                        <option>6:00 PM - 9:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes"
+                        placeholder="Write any further details..."></textarea>
+                </div>
+
+                <button type="submit" class="booking-btn">
+                    Confirm Booking
+                </button>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="my-bookings" id="my-bookings">
+    <div class="container">
+
+        <div class="bookings-heading">
+            <h2>My Bookings</h2>
+            <p>View your service booking details and status.</p>
+        </div>
+
+        <div class="booking-list">
+
+            <div class="booking-item">
+                <div class="booking-info">
+                    <h3>Electrical Repair</h3>
+                    <p><strong>Provider:</strong> Shiza Khan</p>
+                    <p><strong>Date:</strong> 10 December 2026</p>
+                    <p><strong>Time:</strong> 9:00 AM - 12:00 PM</p>
+                </div>
+                <span class="status pending">Pending</span>
+            </div>
+
+            <div class="booking-item">
+                <div class="booking-info">
+                    <h3>Plumbing Service</h3>
+                    <p><strong>Provider:</strong> Amna Raza</p>
+                    <p><strong>Date:</strong> 12 December 2026</p>
+                    <p><strong>Time:</strong> 12:00 PM - 3:00 PM</p>
+                </div>
+                <span class="status confirmed">Confirmed</span>
+            </div>
+
+            <div class="booking-item">
+                <div class="booking-info">
+                    <h3>Home Cleaning</h3>
+                    <p><strong>Provider:</strong> Areeba Malik</p>
+                    <p><strong>Date:</strong> 5 December 2026</p>
+                    <p><strong>Time:</strong> 3:00 PM - 6:00 PM</p>
+                </div>
+                <span class="status completed">Completed</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h2><i class="fa-solid fa-house"></i> Sahulat</h2>
+                <p>
+                    Find trusted professionals for your
+                    home services. Making your life easier
+                    with reliable services.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#providers">Providers</a>
+                <a href="#my-bookings">My Bookings</a>
+            </div>
+
+            <div class="footer-contact">
+    <h3>Contact Us</h3>
+
+    <p>
+        <i class="fas fa-envelope"></i>
+        sahulat@.com
+    </p>
+
+    <p>
+        <i class="fas fa-phone"></i>
+        +92 300 1234567
+    </p>
+
+    <p>
+        <i class="fas fa-location-dot"></i>
+        Karachi, Pakistan
+    </p>
+</div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Sahulat. All Rights Reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
